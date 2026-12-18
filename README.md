@@ -14,7 +14,7 @@ Texas State commissioned Radiant Streets for its autonomous-vehicle teams. Curre
 Each light is an ESP32 running OpenPLC. It sits over an intersection and drives red/yellow/green signals for both directions. It also senses arriving and departing cars with eight time-of-flight sensors. When a car leaves one light heading toward the next, the lights pass a wireless "car coming" message so the next light can turn green before the car arrives.
 
 ![System block diagram](media/block-diagram.png)
-
+*Both lights run the same firmware, so hand-offs work in both directions. Each light's own sensors also feed its Light Logic.*
 ## Demo
 
 The autonomous test bot drives under both lights.
