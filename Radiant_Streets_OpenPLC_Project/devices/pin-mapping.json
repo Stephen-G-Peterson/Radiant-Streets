@@ -1,0 +1,88 @@
+{
+  "ESP32 WROOM": [
+    {
+      "pin": "32",
+      "pinType": "digitalOutput",
+      "address": "%QX0.0",
+      "alias": "NS_R"
+    },
+    {
+      "pin": "33",
+      "pinType": "digitalOutput",
+      "address": "%QX0.1",
+      "alias": "NS_Y"
+    },
+    {
+      "pin": "25",
+      "pinType": "digitalOutput",
+      "address": "%QX0.2",
+      "alias": "NS_G"
+    },
+    {
+      "pin": "26",
+      "pinType": "digitalOutput",
+      "address": "%QX0.3",
+      "alias": "EW_R"
+    },
+    {
+      "pin": "27",
+      "pinType": "digitalOutput",
+      "address": "%QX0.4",
+      "alias": "EW_Y"
+    },
+    {
+      "pin": "14",
+      "pinType": "digitalOutput",
+      "address": "%QX0.5",
+      "alias": "EW_G"
+    },
+    {
+      "pin": "13",
+      "pinType": "digitalOutput",
+      "address": "%QX0.6",
+      "alias": "XSHUT_1"
+    },
+    {
+      "pin": "23",
+      "pinType": "digitalOutput",
+      "address": "%QX0.7",
+      "alias": "XSHUT_2"
+    },
+    {
+      "pin": "19",
+      "pinType": "digitalOutput",
+      "address": "%QX1.0",
+      "alias": "XSHUT_3"
+    },
+    {
+      "pin": "18",
+      "pinType": "digitalOutput",
+      "address": "%QX1.1",
+      "alias": "XSHUT_4"
+    },
+    {
+      "pin": "05",
+      "pinType": "digitalOutput",
+      "address": "%QX1.2",
+      "alias": "XSHUT_5"
+    },
+    {
+      "pin": "17",
+      "pinType": "digitalOutput",
+      "address": "%QX1.3",
+      "alias": "XSHUT_6"
+    },
+    {
+      "pin": "16",
+      "pinType": "digitalOutput",
+      "address": "%QX1.4",
+      "alias": "XSHUT_7"
+    },
+    {
+      "pin": "04",
+      "pinType": "digitalOutput",
+      "address": "%QX1.5",
+      "alias": "XSHUT_8"
+    }
+  ]
+}

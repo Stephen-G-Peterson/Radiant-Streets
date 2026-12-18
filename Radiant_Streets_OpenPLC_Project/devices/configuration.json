@@ -1,0 +1,19 @@
+{
+  "deviceBoard": "ESP32 WROOM",
+  "communicationPort": "COM3",
+  "runtimeIpAddress": "localhost",
+  "vendorScreenData": {},
+  "vendorScreenDataByBoard": {
+    "ESP32 WROOM": {},
+    "OpenPLC Simulator": {},
+    "Arduino Nano ESP32": {}
+  },
+  "selectedPlatformOptions": {},
+  "vppPackagePinsByBoard": {
+    "ESP32 WROOM": {
+      "packageId": "com.openplc.espressif",
+      "version": "1.1.1",
+      "contentHash": "sha256:2aa3ced14e3bc2a63cae6fe47e116c378e95049f0087ff02f13621ddffb2a166"
+    }
+  }
+}

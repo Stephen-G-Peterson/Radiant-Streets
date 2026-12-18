@@ -1,0 +1,26 @@
+# OpenPLC Editor build output (recreated on every build)
+build/
+generated/
+generated_plc.st
+*.o
+*.so
+*.exe
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Test logs and parser output (they hold timestamps and board data)
+*.csv
+results/
+PLC-Logs/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
