@@ -19,7 +19,10 @@ Each light is an ESP32 running OpenPLC. It sits over an intersection and drives 
 
 The autonomous test bot drives under both lights.
 
-[▶ Watch the demo (MP4)](media/demo.mp4)
+
+https://github.com/user-attachments/assets/95e05b5b-1d38-4d11-af0c-c43b42772467
+
+
 
 ## Results
 
